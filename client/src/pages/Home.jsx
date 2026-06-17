@@ -16,6 +16,9 @@ const Home = () => {
             <button className="mt-4 px-6 py-2 bg-amber-600 text-white font-semibold rounded-lg">
               SignUp
             </button>
+             <button className="mt-4 px-6 py-2 bg-blue-600  text-white font-semibold rounded-lg">
+              Register Now
+            </button>
           </div>
         </div>
       </div>

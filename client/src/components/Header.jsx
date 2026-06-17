@@ -14,6 +14,9 @@ const Header = () => {
           <Link to={"/login"} className="hover:underline ">
             Login
           </Link>
+          <Link to={"/register"} className="hover:underline">
+            Register
+          </Link>
         </div>
       </div>
     </>
